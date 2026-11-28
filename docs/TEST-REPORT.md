@@ -55,7 +55,7 @@
 
 상세 탭 자체의 내부 가로 스크롤은 작은 화면에서도 모든 원문 탭 이름을 읽기 위해 유지했습니다. 페이지 전체 가로 스크롤과 구분했습니다.
 
-대표 캡처: [데스크톱](screenshots/desktop-1920.png), [모바일](screenshots/mobile-390.png), [모바일 관계도](screenshots/relationships-mobile.png), [문서 발급](screenshots/documents-desktop.png). 전체 크기·시뮬레이터 캡처, 실제 다운로드한 PNG 및 인쇄 PDF는 별도 산출물의 `qa/`에 있습니다. [원본 사이트 실행 화면](../../baseline/original-archive.png)도 별도로 보존했습니다.
+대표 캡처: [데스크톱](screenshots/desktop-1920.png), [모바일](screenshots/mobile-390.png), [모바일 관계도](screenshots/relationships-mobile.png), [문서 발급](screenshots/documents-desktop.png). 전체 크기·시뮬레이터 캡처, 실제 다운로드한 PNG 및 인쇄 PDF는 별도 산출물의 `qa/`에 있습니다. 원본 사이트 실행 화면은 별도 산출물의 `baseline/original-archive.png`로 보존했습니다.
 
 ## 원본 및 네트워크 검증
 

@@ -69,7 +69,7 @@
 - 대규모 미래 캐릭터 관계도는 데이터 확장 구조만 마련했으며 실제 다수 인물 레이아웃은 추가 데이터 이후 검증해야 합니다.
 - main 병합, Pages 설정 변경, 운영 배포와 배포 후 검증은 실행하지 않았습니다.
 
-이번 작업에서 GitHub 업로드/PR을 시도한 최종 결과와 URL은 `delivery-status.json`에 기록합니다. 이 파일과 최종 채팅의 실제 반환 결과를 기준으로 확인하세요.
+작업 브랜치를 업로드하고 **[Draft PR #1](https://github.com/Mirorun/Aterna/pull/1)**을 생성했습니다. PR은 open/draft, 대상은 main이며 병합하지 않았습니다. 반환 상태는 `delivery-status.json`에 있습니다. Pages 설정과 운영 사이트는 변경하지 않았습니다.
 
 ## 신규 캐릭터·배포·복구 안내
 
