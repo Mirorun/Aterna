@@ -1,0 +1,505 @@
+@keyframes rotate {
+  to {
+    transform: rotate(360deg);
+  }
+}
+@keyframes float {
+  50% {
+    transform: translateY(-8px);
+    opacity: 0.6;
+  }
+}
+@keyframes reveal {
+  from {
+    opacity: 0;
+    transform: translateY(9px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@keyframes sealbreak {
+  0% {
+    filter: brightness(1);
+  }
+  40% {
+    filter: brightness(3);
+    transform: scale(1.18) rotate(15deg);
+  }
+  100% {
+    filter: brightness(1);
+    transform: scale(1);
+  }
+}
+@keyframes wardpass {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(0.25) rotate(0);
+  }
+  30% {
+    opacity: 0.55;
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(3) rotate(30deg);
+  }
+}
+@keyframes riftpass {
+  0% {
+    opacity: 0;
+    transform: scaleX(0.02) rotate(20deg);
+  }
+  30% {
+    opacity: 0.65;
+  }
+  100% {
+    opacity: 0;
+    transform: scaleX(1.4) rotate(-15deg);
+  }
+}
+@keyframes sunpass {
+  0% {
+    opacity: 0;
+    transform: translateX(-100%);
+  }
+  30% {
+    opacity: 0.4;
+  }
+  100% {
+    opacity: 0;
+    transform: translateX(100%);
+  }
+}
+.grimoire-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background:
+    radial-gradient(ellipse at 50% 40%, #12213560, #050910df 75%),
+    url("../assets/images/archive-library.webp") center/cover;
+  perspective: 2000px;
+  overflow: hidden;
+  transition:
+    opacity 0.65s,
+    visibility 0.65s;
+}
+.grimoire-overlay.is-open {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+.intro-eyebrow {
+  font-family: var(--latin);
+  font-size: 0.8rem;
+  letter-spacing: 0.26em;
+  color: #c6b488;
+  text-align: center;
+}
+.intro-invitation {
+  font-family: var(--serif);
+  color: #ded5c3;
+  font-size: 1rem;
+  margin: 10px 0 35px;
+  text-align: center;
+  letter-spacing: 0.08em;
+}
+.book-stage {
+  width: 300px;
+  height: 407px;
+  position: relative;
+  transform-style: preserve-3d;
+  padding: 0;
+  transform: rotateY(-12deg) rotateX(4deg);
+  transition: transform 0.6s;
+  filter: drop-shadow(0 25px 35px #0009);
+}
+.book-stage:hover {
+  transform: rotateY(-6deg) rotateX(3deg) translateY(-5px);
+}
+.book-back {
+  position: absolute;
+  inset: 0;
+  background: #08121f;
+  border: 2px solid #aa8850;
+  border-radius: 3px 12px 12px 3px;
+  transform: translateZ(-18px);
+}
+.book-pages {
+  position: absolute;
+  top: 7px;
+  bottom: 7px;
+  right: -12px;
+  width: 20px;
+  background: repeating-linear-gradient(
+    90deg,
+    #b19e77 0px,
+    #e6d9b7 1px,
+    #c2b28f 2px
+  );
+  transform: rotateY(60deg);
+  transform-origin: left;
+  box-shadow: 4px 0 8px #0008;
+}
+.book-cover {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid #ad8a48;
+  border-radius: 3px 10px 10px 3px;
+  background:
+    radial-gradient(ellipse at 35% 20%, #243b4f55, transparent 60%),
+    repeating-linear-gradient(19deg, #8c9daa05 0 1px, transparent 1px 4px),
+    repeating-linear-gradient(99deg, #5b718810 0 1px, transparent 1px 3px),
+    linear-gradient(120deg, #142332, #080f1a 80%);
+  box-shadow:
+    inset 12px 0 22px #0009,
+    inset 0 0 0 6px #b28d4933,
+    inset 0 0 0 10px #050d1a,
+    inset 0 0 0 11px #b28d4966;
+  transform-origin: left center;
+  backface-visibility: hidden;
+  transition: transform 1.15s cubic-bezier(0.55, 0.05, 0.25, 1) 0.25s;
+  z-index: 4;
+  overflow: hidden;
+}
+.book-cover:after {
+  content: "";
+  position: absolute;
+  inset: 16px;
+  border: 1px solid #a6884350;
+  pointer-events: none;
+}
+.book-spine {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 18px;
+  border-right: 1px solid #d6ae5940;
+  background:
+    repeating-linear-gradient(
+      0deg,
+      transparent 0 65px,
+      #b4965a60 66px 68px,
+      transparent 69px 77px
+    ),
+    linear-gradient(90deg, #02070e, #233243, #030b14);
+}
+.book-label {
+  font-family: var(--latin);
+  letter-spacing: 0.3em;
+  font-size: 1.2rem;
+  color: #c7aa73;
+  margin-top: 12px;
+  text-shadow: 1px 1px #000;
+}
+.book-rule {
+  width: 65px;
+  height: 1px;
+  background: var(--gold-line);
+  margin-top: 10px;
+}
+.cover-orbit {
+  width: 172px;
+  height: 172px;
+  position: relative;
+  display: grid;
+  place-items: center;
+  margin: 10px 0;
+}
+.cover-orbit img {
+  width: 142px;
+  filter: drop-shadow(0 0 5px #b7a36b30);
+}
+.orbit-runes {
+  position: absolute;
+  inset: 2px;
+  border: 1px dotted #a58e5860;
+  border-radius: 50%;
+  font-family: var(--latin);
+  font-size: 10px;
+  color: #c0a46c;
+  letter-spacing: 0.32em;
+  padding-top: 1px;
+  animation: rotate 70s linear infinite;
+}
+.cover-jewel {
+  position: absolute;
+  left: calc(50% - 7px);
+  top: calc(50% - 7px);
+  width: 14px;
+  height: 18px;
+  background: radial-gradient(circle at 30% 30%, #c2edf3, #3e7c9d 40%, #0c2c49);
+  border: 1px solid #c4aa67;
+  clip-path: polygon(50% 0, 100% 25%, 85% 80%, 50% 100%, 15% 80%, 0 25%);
+  filter: drop-shadow(0 0 12px #82d6f0);
+}
+.book-title {
+  font-family: var(--latin);
+  font-size: 1.85rem;
+  line-height: 1.05;
+  color: #d4bc85;
+  text-shadow: 0 2px 2px #000;
+}
+.book-korean {
+  font-family: var(--serif);
+  font-size: 0.65rem;
+  letter-spacing: 0.13em;
+  color: #aa9a7a;
+  margin-top: 13px;
+}
+.book-edition {
+  font-family: var(--latin);
+  font-size: 0.5rem;
+  letter-spacing: 0.18em;
+  color: #a38c5d;
+  margin: 24px 0 15px;
+}
+.book-corner {
+  position: absolute;
+  font-size: 34px;
+  color: #c0a16a;
+  line-height: 1;
+  z-index: 1;
+  text-shadow: 1px 2px #000;
+}
+.corner-tl {
+  top: 5px;
+  left: 8px;
+}
+.corner-tr {
+  top: 5px;
+  right: 4px;
+}
+.corner-bl {
+  bottom: 6px;
+  left: 8px;
+}
+.corner-br {
+  bottom: 6px;
+  right: 4px;
+}
+.book-clasp {
+  position: absolute;
+  right: -9px;
+  top: 48%;
+  width: 28px;
+  height: 26px;
+  background: linear-gradient(90deg, #51402b, #c2a16a, #655131);
+  border: 1px solid #d2b477;
+  z-index: 5;
+  transition: transform 0.3s;
+}
+.book-leaf {
+  position: absolute;
+  inset: 5px 3px 5px 5px;
+  background: linear-gradient(90deg, #ac976d, #e9dfbf 20%, #d8c9a4);
+  border: 1px solid #c3a567;
+  transform-origin: left;
+  transition: transform 1.05s cubic-bezier(0.5, 0.05, 0.25, 1);
+  z-index: 2;
+  display: grid;
+  place-items: center;
+  color: #7c6339;
+  font-family: var(--latin);
+  font-size: 1.5rem;
+  line-height: 2;
+}
+.book-leaf span {
+  transform: rotateY(180deg);
+}
+.leaf-two {
+  z-index: 1;
+}
+.book-stage.unsealing .cover-orbit {
+  animation: sealbreak 0.65s ease;
+}
+.book-stage.unsealing .cover-jewel {
+  box-shadow: 0 0 45px #8cddff;
+  filter: brightness(3);
+}
+.book-stage.unsealing .book-clasp {
+  transform: translateX(38px) rotate(30deg);
+}
+.book-stage.opening {
+  transform: scale(1.08) translateX(28%) rotateY(-4deg);
+}
+.book-stage.opening .book-cover {
+  transform: rotateY(-162deg);
+}
+.book-stage.opening .leaf-one {
+  transform: rotateY(-151deg);
+  transition-delay: 0.42s;
+}
+.book-stage.opening .leaf-two {
+  transform: rotateY(-140deg);
+  transition-delay: 0.53s;
+}
+.intro-hint {
+  font-family: var(--serif);
+  font-size: 0.8rem;
+  color: #c7b895;
+  margin-top: 35px;
+}
+.intro-controls {
+  display: flex;
+  gap: 22px;
+  align-items: center;
+  margin-top: 10px;
+}
+.intro-controls label {
+  font-size: 0.7rem;
+  color: #a6abae;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.intro-controls input {
+  width: 15px;
+  height: 15px;
+}
+.intro-controls .text-button {
+  font-size: 0.75rem;
+}
+.intro-footnote {
+  font-size: 0.65rem;
+  color: #8c918f;
+  letter-spacing: 0.12em;
+  margin-top: 27px;
+}
+.detail-content.reveal,
+.secret-record.reveal {
+  animation: reveal 0.45s both;
+}
+.secret-record.reveal li {
+  animation: reveal 0.45s both;
+  animation-delay: calc(var(--i, 0) * 70ms);
+}
+.seal-breaking {
+  animation: sealbreak 0.55s ease;
+}
+.relic-widget.pulse {
+  animation: sealbreak 0.4s ease;
+}
+#transitionVeil {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 70;
+  overflow: hidden;
+}
+#transitionVeil span,
+#transitionVeil i,
+#transitionVeil b {
+  position: absolute;
+  opacity: 0;
+}
+#transitionVeil[data-effect="ward"] span {
+  width: 48vw;
+  height: 48vw;
+  top: 50%;
+  left: 50%;
+  border: 1px solid var(--accent);
+  clip-path: polygon(25% 0, 75% 0, 100% 50%, 75% 100%, 25% 100%, 0 50%);
+  box-shadow: inset 0 0 80px var(--accent-soft);
+  animation: wardpass 0.7s ease-out;
+}
+#transitionVeil[data-effect="feather"] span {
+  inset: -20%;
+  background: linear-gradient(
+    100deg,
+    transparent 25%,
+    #7b46ae4a 48%,
+    #d6b8ff60 50%,
+    #5a377840 52%,
+    transparent 70%
+  );
+  animation: riftpass 0.65s ease-out;
+}
+#transitionVeil[data-effect="feather"] b {
+  font-size: 140px;
+  left: 42%;
+  top: 40%;
+  color: #4d3c64;
+  animation: wardpass 0.7s ease-out;
+}
+#transitionVeil[data-effect="sun"] span {
+  inset: -20%;
+  background: linear-gradient(
+    110deg,
+    transparent 20%,
+    #ddc27f50,
+    #f6e4bc60 50%,
+    transparent 75%
+  );
+  animation: sunpass 0.7s ease-out;
+}
+.tab-inactive * {
+  animation-play-state: paused !important;
+}
+.motion-off *,
+.motion-off *:before,
+.motion-off *:after {
+  animation: none !important;
+  transition: none !important;
+  scroll-behavior: auto !important;
+}
+.motion-off .library-scene {
+  transform: none;
+  will-change: auto;
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    scroll-behavior: auto !important;
+  }
+  *,
+  *:before,
+  *:after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+@keyframes runeburst {
+  0% {
+    opacity: 0;
+    transform: scale(0.8) rotate(0);
+  }
+  30% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: scale(2.5) rotate(35deg);
+  }
+}
+.cover-orbit:before {
+  content: "ᚨ · ✦ · ᛖ · ✧ · ᚱ · ✦ · ᚾ";
+  position: absolute;
+  inset: 0;
+  color: #b9d6e1;
+  font-size: 12px;
+  letter-spacing: 9px;
+  border: 1px dotted #8bc7d380;
+  border-radius: 50%;
+  opacity: 0;
+  pointer-events: none;
+}
+.book-stage.unsealing .cover-orbit:before {
+  animation: runeburst 1s ease-out;
+}
+.book-stage.unsealing .book-cover {
+  overflow: visible;
+}
+.book-stage.opening .book-cover {
+  overflow: hidden;
+}

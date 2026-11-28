@@ -1,0 +1,41 @@
+{
+  "localAndRemoteHTMLContentIdentical": true,
+  "characterDataExactMatch": true,
+  "characters": [
+    "noe",
+    "luciano",
+    "eris"
+  ],
+  "simulations": {
+    "states": {
+      "exactMatch": true,
+      "entries": 3
+    },
+    "sectors": {
+      "exactMatch": true,
+      "entries": 3
+    },
+    "spells": {
+      "exactMatch": true,
+      "entries": 3
+    },
+    "potions": {
+      "exactMatch": true,
+      "entries": 3
+    }
+  },
+  "images": {
+    "noe.png": {
+      "sha256": "f82f762a5b78fb58838fadee06300510b85817da4e777d302e7f3d42d1b5abad",
+      "unchanged": true
+    },
+    "luciano.png": {
+      "sha256": "a6a0f19e55ec89d0daa48f5c75a992d17deab4b42bbc1e8474fb7ebc7bd37e48",
+      "unchanged": true
+    },
+    "eris.png": {
+      "sha256": "a3dca4ced82151e11e0fcfc79345f96d8337ac432a1ebde400276031bd79469c",
+      "unchanged": true
+    }
+  }
+}

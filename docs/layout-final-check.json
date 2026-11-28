@@ -1,0 +1,25 @@
+{
+  "date": "2026-11-28T07:42:29.553Z",
+  "widths": [
+    {
+      "viewport": 1920,
+      "scroll": 1920
+    },
+    {
+      "viewport": 1440,
+      "scroll": 1440
+    },
+    {
+      "viewport": 768,
+      "scroll": 768
+    },
+    {
+      "viewport": 390,
+      "scroll": 390
+    },
+    {
+      "viewport": 360,
+      "scroll": 360
+    }
+  ]
+}
