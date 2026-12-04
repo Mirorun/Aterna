@@ -1,0 +1,831 @@
+@media (min-width: 1600px) {
+  .archive-heading {
+    padding-top: 40px;
+    padding-bottom: 32px;
+  }
+  .masthead {
+    padding-right: max(4.5%, calc((100vw - 1552px) / 2));
+    padding-left: max(4.5%, calc((100vw - 1552px) / 2));
+  }
+  .profile {
+    gap: 55px;
+  }
+  .character-cards {
+    margin-bottom: 38px;
+  }
+}
+@media (max-width: 1200px) {
+  main {
+    padding: 0 32px;
+  }
+  .main-nav {
+    gap: 22px;
+  }
+  .masthead {
+    padding-left: 28px;
+    padding-right: 28px;
+  }
+  .header-actions {
+    gap: 12px;
+  }
+  .character-card {
+    gap: 12px;
+    padding-right: 10px;
+  }
+  .card-symbol {
+    display: none;
+  }
+  .card-information strong {
+    font-size: 0.95rem;
+  }
+  .card-information small {
+    font-size: 0.7rem;
+  }
+  .profile {
+    gap: 28px;
+    grid-template-columns: minmax(0, 0.86fr) minmax(0, 1.1fr);
+  }
+  .detail-navigation {
+    gap: 16px;
+  }
+  .simulation-stage {
+    grid-template-columns: 1fr;
+  }
+  .site-footer {
+    margin-left: 32px;
+    margin-right: 32px;
+  }
+  .relation-layout {
+    grid-template-columns: minmax(0, 1fr) 280px;
+  }
+  .document-layout {
+    grid-template-columns: 260px 1fr;
+  }
+}
+@media (max-width: 900px) {
+  .masthead {
+    flex-wrap: wrap;
+    gap: 12px;
+    min-height: auto;
+    padding: 15px 25px 0;
+  }
+  .brand img {
+    width: 48px;
+    height: 48px;
+  }
+  .brand strong {
+    font-size: 1.1rem;
+  }
+  .header-actions {
+    margin-left: auto;
+  }
+  .main-nav {
+    order: 3;
+    flex-basis: 100%;
+    justify-content: center;
+    gap: 50px;
+    height: 51px;
+  }
+  .main-nav button[aria-current="page"]:after {
+    bottom: 0;
+  }
+  .archive-heading h1 {
+    font-size: 3rem;
+  }
+  .character-cards {
+    gap: 9px;
+  }
+  .character-card {
+    flex-direction: column;
+    text-align: center;
+    padding: 12px 6px;
+    gap: 8px;
+  }
+  .card-thumb {
+    width: 65px;
+    height: 65px;
+  }
+  .card-information .eyebrow {
+    font-size: 0.6rem;
+  }
+  .card-information small {
+    font-size: 0.68rem;
+  }
+  .profile {
+    grid-template-columns: minmax(0, 0.75fr) minmax(0, 1fr);
+    gap: 25px;
+  }
+  .profile-heading h2 {
+    font-size: 1.65rem;
+  }
+  .english-name {
+    font-size: 0.8rem;
+  }
+  .profile-topline {
+    margin-bottom: 16px;
+  }
+  .profile-topline .eyebrow {
+    font-size: 0.58rem;
+  }
+  .profile-topline > span:last-child {
+    display: none;
+  }
+  .profile-heading blockquote {
+    font-size: 0.875rem;
+  }
+  .profile-subtitle {
+    font-size: 0.75rem;
+  }
+  .specs {
+    gap: 16px;
+  }
+  .specs dd {
+    font-size: 0.8rem;
+  }
+  .specs dt {
+    font-size: 0.7rem;
+  }
+  .portrait-frame {
+    padding: 8px;
+  }
+  .portrait-caption {
+    flex-direction: column;
+    gap: 2px;
+    font-size: 0.55rem;
+    padding-top: 8px;
+  }
+  .portrait-caption span:last-child {
+    font-size: 0.7rem;
+  }
+  .portrait-tools {
+    flex-wrap: wrap;
+  }
+  .relic-widget {
+    padding: 15px;
+  }
+  .relic-top {
+    flex-wrap: wrap;
+    gap: 2px;
+  }
+  .relic-body {
+    gap: 12px;
+    align-items: flex-start;
+  }
+  .relic-orb {
+    width: 40px;
+    height: 44px;
+  }
+  .relic-status {
+    font-size: 0.8rem;
+  }
+  .relic-description {
+    font-size: 0.73rem;
+  }
+  .detail-navigation {
+    gap: 20px;
+  }
+  .detail-navigation button {
+    flex: none;
+  }
+  .record-section p {
+    font-size: 0.9rem;
+  }
+  .search-field {
+    min-width: 180px;
+  }
+  .filter-label > span,
+  .record-count {
+    display: none;
+  }
+  .filter-label select {
+    max-width: 180px;
+  }
+  .site-footer > span {
+    display: none;
+  }
+  .site-footer button {
+    margin-left: auto;
+  }
+  .relation-layout {
+    grid-template-columns: 1fr;
+  }
+  .constellation {
+    height: 490px;
+  }
+  .document-layout {
+    grid-template-columns: 1fr;
+  }
+  .document-form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0 20px;
+  }
+  .document-form > label,
+  .document-form > input,
+  .document-form > select,
+  .document-form > button,
+  .document-form > p {
+    grid-column: 1/-1;
+  }
+  .parchment {
+    min-height: 550px;
+  }
+}
+@media (max-width: 650px) {
+  main {
+    padding: 0 20px;
+  }
+  .masthead {
+    padding: 14px 20px 0;
+  }
+  .brand img {
+    width: 43px;
+    height: 43px;
+  }
+  .brand {
+    gap: 10px;
+  }
+  .brand strong {
+    font-size: 1.05rem;
+  }
+  .brand small {
+    font-size: 0.6rem;
+  }
+  .header-actions {
+    gap: 11px;
+  }
+  .close-book {
+    font-size: 0.7rem;
+  }
+  .close-book span {
+    display: none;
+  }
+  .icon-button {
+    width: 40px;
+    height: 40px;
+  }
+  .main-nav {
+    justify-content: space-between;
+    gap: 20px;
+    height: 53px;
+  }
+  .main-nav button {
+    font-size: 0.8rem;
+  }
+  .archive-heading {
+    padding: 25px 0 22px;
+  }
+  .archive-heading .eyebrow {
+    font-size: 0.6rem;
+    letter-spacing: 0.16em;
+  }
+  .archive-heading h1 {
+    font-size: 2.1rem;
+    letter-spacing: -0.01em;
+    margin: 10px 0;
+  }
+  .archive-subtitle {
+    font-size: 0.78rem;
+    letter-spacing: 0.06em;
+  }
+  .heading-star {
+    font-size: 19px;
+  }
+  .heading-rule {
+    margin: 16px auto;
+  }
+  .archive-meta {
+    flex-direction: column;
+    gap: 12px;
+  }
+  .archive-meta > span {
+    font-size: 0.75rem;
+  }
+  .clearance-button {
+    font-size: 0.75rem;
+  }
+  .catalog-toolbar {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .filter-label {
+    flex: 1;
+    min-width: 0;
+  }
+  .filter-label select {
+    width: 100%;
+    max-width: none;
+    font-size: 0.75rem;
+    padding-left: 9px;
+  }
+  .search-field {
+    flex-basis: 100%;
+    margin-left: 0;
+    width: 100%;
+    min-width: 0;
+  }
+  .search-field input {
+    min-height: 44px;
+    font-size: 0.85rem;
+  }
+  .character-cards {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 7px;
+    margin-bottom: 25px;
+  }
+  .character-card {
+    padding: 12px 4px 10px;
+    min-height: 150px;
+  }
+  .card-thumb {
+    width: 59px;
+    height: 62px;
+  }
+  .card-information strong {
+    font-size: 0.8rem;
+    line-height: 1.5;
+    word-break: keep-all;
+  }
+  .card-information .eyebrow {
+    font-size: 0.55rem;
+    letter-spacing: 0;
+  }
+  .card-information small {
+    font-size: 0.65rem;
+    word-break: keep-all;
+    margin-top: 6px;
+    line-height: 1.5;
+  }
+  .selected-mark {
+    top: 2px;
+    right: 5px;
+    font-size: 9px;
+  }
+  .profile {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+  .portrait-column {
+    max-width: 460px;
+    width: 100%;
+    margin: auto;
+  }
+  .portrait-heading {
+    margin-bottom: 12px;
+  }
+  .portrait-frame {
+    padding: 9px;
+  }
+  .portrait-caption {
+    flex-direction: row;
+    padding: 10px 3px 0;
+  }
+  .portrait-caption span {
+    font-size: 0.65rem;
+  }
+  .portrait-caption span:last-child {
+    font-size: 0.7rem;
+  }
+  .portrait-astrolabe {
+    inset: -8px;
+  }
+  .relic-widget {
+    margin-top: 20px;
+    padding: 15px 17px;
+    min-height: 130px;
+  }
+  .relic-top {
+    flex-wrap: nowrap;
+  }
+  .relic-top .eyebrow {
+    font-size: 0.58rem;
+    letter-spacing: 0.1em;
+  }
+  .relic-body {
+    align-items: center;
+  }
+  .relic-orb {
+    width: 45px;
+    height: 48px;
+  }
+  .relic-status {
+    font-size: 0.85rem;
+  }
+  .relic-description {
+    font-size: 0.75rem;
+  }
+  .portrait-tools {
+    font-size: 0.75rem;
+  }
+  .portrait-tools button {
+    font-size: 0.75rem;
+    min-height: 44px;
+  }
+  .record-column {
+    padding-top: 6px;
+  }
+  .profile-topline .eyebrow {
+    font-size: 0.65rem;
+  }
+  .profile-topline > span:last-child {
+    display: block;
+  }
+  .english-name {
+    font-size: 0.95rem;
+  }
+  .profile-heading h2 {
+    font-size: 2rem;
+  }
+  .profile-subtitle {
+    font-size: 0.875rem;
+  }
+  .profile-heading blockquote {
+    font-size: 1rem;
+    margin-top: 22px;
+  }
+  .specs {
+    gap: 18px 15px;
+    padding: 22px 0;
+  }
+  .specs dt {
+    font-size: 0.8rem;
+  }
+  .specs dd {
+    font-size: 0.9rem;
+  }
+  .detail-navigation {
+    padding-top: 5px;
+    gap: 22px;
+  }
+  .detail-navigation button {
+    font-size: 0.875rem;
+    min-height: 49px;
+  }
+  .detail-content {
+    padding-top: 23px;
+  }
+  .record-section p {
+    font-size: 1rem;
+    line-height: 1.95;
+  }
+  .career-list li,
+  .trait-list li {
+    font-size: 0.95rem;
+    padding-top: 9px;
+    padding-bottom: 9px;
+  }
+  .record-section h3 {
+    font-size: 1.12rem;
+  }
+  .stat-header {
+    font-size: 0.9rem;
+  }
+  .stat-note {
+    font-size: 0.8rem;
+  }
+  .class-entry h4 {
+    font-size: 0.95rem;
+  }
+  .exploration-note {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .exploration-note p {
+    flex: 1;
+    font-size: 0.75rem;
+  }
+  .exploration-note > span:last-child {
+    flex-basis: 100%;
+    text-align: right;
+  }
+  .site-footer {
+    margin: 5px 20px 0;
+    padding: 25px 0;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  .site-footer p {
+    font-size: 0.65rem;
+  }
+  .site-footer img {
+    width: 38px;
+  }
+  .site-footer button {
+    font-size: 0.7rem;
+  }
+  .section-title h2 {
+    font-size: 1.6rem;
+  }
+  .section-title > p:last-child {
+    font-size: 0.875rem;
+    word-break: keep-all;
+  }
+  .panel {
+    padding: 20px;
+  }
+  .constellation {
+    height: 460px;
+  }
+  .relation-node {
+    width: 100px;
+    padding: 6px;
+  }
+  .relation-node img {
+    width: 64px;
+    height: 65px;
+  }
+  .relation-node strong {
+    font-size: 0.7rem;
+  }
+  .relation-edge-button {
+    font-size: 0.65rem;
+    padding: 7px;
+    min-height: 44px;
+  }
+  .relations-toolbar {
+    align-items: stretch;
+  }
+  .relations-toolbar label {
+    width: 100%;
+  }
+  .relations-toolbar select {
+    float: right;
+    max-width: 190px;
+  }
+  .relation-detail h3 {
+    font-size: 1.1rem;
+  }
+  .parchment {
+    padding: 35px 26px;
+    min-height: 540px;
+  }
+  .parchment h3 {
+    font-size: 1.5rem;
+    letter-spacing: 0.04em;
+  }
+  .parchment .eyebrow {
+    font-size: 0.6rem;
+    letter-spacing: 0.1em;
+  }
+  .document-name {
+    font-size: 1.35rem;
+    padding: 10px 15px;
+  }
+  .document-copy {
+    font-size: 0.9rem;
+  }
+  .document-bottom {
+    margin: 30px 0 0;
+    font-size: 0.65rem;
+  }
+  .document-buttons {
+    gap: 8px;
+  }
+  .document-buttons button {
+    padding: 10px 12px;
+    font-size: 0.8rem;
+  }
+  .conversation {
+    padding: 20px;
+  }
+  .conversation-line {
+    font-size: 1rem;
+    min-height: 145px;
+  }
+  .conversation-choices button {
+    font-size: 0.875rem;
+  }
+  .simulation-stage {
+    padding: 20px;
+    gap: 25px;
+  }
+  .sim-choice {
+    font-size: 0.875rem;
+  }
+  .sim-result p {
+    font-size: 0.9rem;
+  }
+  .sim-result h4 {
+    font-size: 1rem;
+  }
+  .assistant-notice p {
+    font-size: 0.95rem;
+  }
+  .grimoire-overlay {
+    padding: 20px;
+  }
+  .intro-eyebrow {
+    font-size: 0.58rem;
+    letter-spacing: 0.15em;
+  }
+  .intro-invitation {
+    font-size: 0.85rem;
+    margin-bottom: 28px;
+  }
+  .book-stage {
+    width: 250px;
+    height: 340px;
+  }
+  .book-label {
+    font-size: 1rem;
+    margin-top: 10px;
+  }
+  .cover-orbit {
+    width: 145px;
+    height: 145px;
+    margin: 4px 0;
+  }
+  .cover-orbit img {
+    width: 128px;
+  }
+  .book-title {
+    font-size: 1.5rem;
+  }
+  .book-korean {
+    font-size: 0.55rem;
+    margin-top: 10px;
+  }
+  .book-edition {
+    font-size: 0.42rem;
+    margin: 18px 0 12px;
+  }
+  .book-corner {
+    font-size: 29px;
+  }
+  .intro-hint {
+    font-size: 0.75rem;
+    margin-top: 29px;
+  }
+  .intro-controls {
+    gap: 17px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .intro-controls label {
+    font-size: 0.65rem;
+  }
+  .intro-footnote {
+    margin-top: 19px;
+    font-size: 0.6rem;
+  }
+  dialog {
+    padding: 32px 23px;
+  }
+  .ornate-dialog h2 {
+    font-size: 1.4rem;
+  }
+  .setting-row {
+    font-size: 0.9rem;
+  }
+}
+@media (max-height: 720px) {
+  .grimoire-overlay .intro-footnote {
+    display: none;
+  }
+  .grimoire-overlay .intro-invitation {
+    margin-bottom: 18px;
+  }
+  .book-stage {
+    width: 230px;
+    height: 315px;
+  }
+  .book-label {
+    font-size: 0.9rem;
+  }
+  .cover-orbit {
+    height: 130px;
+    width: 130px;
+    margin: 2px 0;
+  }
+  .cover-orbit img {
+    width: 110px;
+  }
+  .book-title {
+    font-size: 1.45rem;
+  }
+  .book-edition {
+    margin: 15px 0 12px;
+  }
+  .intro-hint {
+    margin-top: 20px;
+  }
+}
+@media print {
+  @page {
+    size: A4;
+    margin: 15mm;
+  }
+  body {
+    background: white;
+    color: #453923;
+  }
+  body * {
+    visibility: hidden;
+  }
+  #documentsView,
+  #documentsView *,
+  #documentPreview,
+  #documentPreview * {
+    visibility: visible;
+  }
+  #documentsView {
+    display: block !important;
+    position: absolute;
+    inset: 0;
+    padding: 0;
+  }
+  .section-title,
+  .document-form,
+  .document-buttons {
+    display: none !important;
+  }
+  .document-layout {
+    display: block;
+  }
+  .parchment {
+    box-shadow: none;
+    min-height: 220mm;
+    width: 100%;
+    background: #f4e8c8 !important;
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+  .document-preview {
+    width: 100%;
+  }
+  .library-scene,
+  .scene-wash,
+  #particles,
+  #grimoire {
+    display: none !important;
+  }
+}
+
+@media (max-width: 650px) {
+  .relation-node {
+    width: 112px;
+  }
+  .relation-node strong {
+    word-break: keep-all;
+    line-height: 1.6;
+  }
+  .intro-controls label {
+    min-height: 44px;
+  }
+  .intro-controls input {
+    width: 20px;
+    height: 20px;
+  }
+  .intro-controls .text-button {
+    min-height: 44px;
+  }
+}
+.skip-link:not(:focus) {
+  clip-path: inset(50%);
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+@media print {
+  .document-preview > .source-note {
+    display: none !important;
+  }
+}
+
+@media print {
+  #toast,
+  .grimoire-overlay,
+  .masthead,
+  .site-footer {
+    display: none !important;
+  }
+}
+@media (max-width: 650px) {
+  .card-information .eyebrow {
+    display: none;
+  }
+  .card-information strong {
+    font-size: 0.875rem;
+  }
+  .card-information small {
+    font-size: 0.75rem;
+  }
+  .character-card {
+    min-height: 150px;
+  }
+  .archive-meta > span {
+    display: none;
+  }
+  .archive-heading .heading-star {
+    display: none;
+  }
+  .archive-heading {
+    padding-top: 24px;
+  }
+  .heading-rule {
+    margin: 12px auto;
+  }
+}

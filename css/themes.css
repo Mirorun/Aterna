@@ -1,0 +1,57 @@
+html[data-character="noe"] {
+  --accent: #7bbbc8;
+  --accent-soft: #7bbbc826;
+  --secondary: #729c99;
+}
+html[data-character="luciano"] {
+  --accent: #bd9be0;
+  --accent-soft: #b08bdb26;
+  --secondary: #ae8b58;
+}
+html[data-character="eris"] {
+  --accent: #e1ca8a;
+  --accent-soft: #e1ca8a26;
+  --secondary: #afcedc;
+}
+[data-character="noe"] .portrait-astrolabe:before {
+  border-radius: 0;
+  clip-path: polygon(25% 0, 75% 0, 100% 50%, 75% 100%, 25% 100%, 0 50%);
+  border: 2px solid var(--accent);
+  transform: rotate(30deg);
+}
+[data-character="luciano"] .portrait-astrolabe {
+  border-radius: 45% 55% 55% 45%;
+  transform: rotate(25deg);
+}
+[data-character="luciano"] .portrait-astrolabe:after {
+  content: "❧";
+}
+[data-character="eris"] .portrait-astrolabe {
+  border: 4px double var(--accent);
+  box-shadow: 0 0 55px #e2c98323;
+}
+[data-character="eris"] .portrait-astrolabe:after {
+  content: "☼";
+}
+body.confidential .small-seal {
+  background: #ad8e4d;
+  border-color: #ddc590;
+  color: #17202b;
+  clip-path: polygon(
+    5% 0,
+    45% 5%,
+    43% 46%,
+    60% 38%,
+    56% 0,
+    100% 4%,
+    97% 100%,
+    5% 95%
+  );
+}
+body.confidential #clearanceButton {
+  border-color: var(--gold);
+}
+body.confidential #recordStamp {
+  color: var(--gold-light);
+  background: #bc983518;
+}
